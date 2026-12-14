@@ -1,0 +1,24 @@
+:root { color-scheme: dark; font: 16px/1.6 "Aptos", "Noto Sans CJK SC", "PingFang SC", sans-serif; background: #080e17; color: #eef2f4; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100dvh; background: radial-gradient(ellipse at 50% 38%, #122131, #080e17 62%); }
+header { padding: 20px clamp(16px, 4vw, 50px); }
+a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border: 1px solid #374457; border-radius: 8px; color: #e5bc94; text-decoration: none; }
+a:hover { background: #1b2533; }
+main { width: min(560px, calc(100% - 32px)); margin: clamp(12px, 8vh, 100px) auto 32px; }
+.intro { margin-bottom: 26px; }
+h1 { margin: 0; font-size: clamp(26px, 6vw, 42px); font-weight: 620; letter-spacing: .035em; }
+p { margin: 8px 0 0; color: #a9b8c9; }
+button { --signal: #e5bc94; display: grid; justify-items: center; align-content: center; gap: 8px; background: #101c2a; color: #eef2f4; font: inherit; width: 100%; min-height: min(270px, 44dvh); padding: 16px; border: 1px solid #3b4b61; border-radius: 13px; cursor: pointer; touch-action: manipulation; }
+button:hover { background: #172638; }
+button:focus-visible, a:focus-visible { outline: 2px solid #e5bc94; outline-offset: 4px; }
+button[data-phase="waiting"] { --signal: #edac61; background: #29221d; }
+button[data-phase="go"] { --signal: #8bf0cb; background: #12362f; border-color: #54a78e; }
+button[data-phase="early"] { --signal: #f1ad9f; background: #34232a; }
+.signal { display: block; width: 15px; height: 15px; margin-bottom: 7px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 27px var(--signal); }
+button strong { font-size: 24px; letter-spacing: .025em; }
+button small { color: #afbdcc; font-size: 13px; }
+dl { display: flex; gap: 24px; justify-content: space-between; margin: 19px 0 0; padding-top: 14px; border-top: 1px solid #354457; }
+dl div { display: flex; gap: 8px; flex-wrap: wrap; }
+dt { color: #a9b8c9; }
+dd { margin: 0; font-variant-numeric: tabular-nums; color: #e5bc94; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

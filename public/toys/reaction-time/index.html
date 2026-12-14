@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080e17">
+    <title>反应速度测试</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="./play.js"></script>
+  </head>
+  <body>
+    <header><a href="../../" aria-label="返回星系">← 返回星系</a></header>
+    <main>
+      <div class="intro"><h1>反应速度测试</h1><p>等到出现「现在」后，以最快速度按下按钮。</p></div>
+      <button id="trigger" type="button"><span class="signal" aria-hidden="true"></span><strong id="prompt">点击开始</strong><small id="hint">也可使用空格键或回车键</small></button>
+      <dl><div><dt>最近成绩</dt><dd id="last">—</dd></div><div><dt>本次最佳</dt><dd id="best">—</dd></div></dl>
+      <p id="status" aria-live="polite" class="sr-only"></p>
+    </main>
+  </body>
+</html>

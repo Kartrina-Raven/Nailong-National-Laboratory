@@ -1,0 +1,9 @@
+{
+  "id": "reaction-time",
+  "name": "反应速度测试",
+  "author": "Orbit IX",
+  "description": "当信号从琥珀色变为青绿色时立刻点击，看看大脑和手指之间隔着多少毫秒。",
+  "category": "test",
+  "createdAt": "2026-12-14",
+  "planet": { "type": "ocean", "color": "#69b89c", "seed": 42 }
+}

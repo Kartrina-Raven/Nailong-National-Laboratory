@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>我的第一个作品</title>
+    <link rel="icon" href="data:,">
+    <style>
+      :root { color-scheme: dark; font: 16px/1.65 system-ui, sans-serif; }
+      body { max-width: 38rem; margin: 2rem auto; padding: 0 1rem; }
+      button { min-height: 44px; padding: 0 1rem; font: inherit; cursor: pointer; }
+      a { color: #dfbb92; }
+    </style>
+  </head>
+  <body>
+    <nav><a href="../../">返回星系</a></nav>
+    <main>
+      <h1>我的第一个作品</h1>
+      <button type="button" id="try">试一下</button>
+      <p id="result" role="status"></p>
+    </main>
+    <script>
+      const messages = ['收到你的第一条信号。', '第二条信号也收到了。', '信号已从轨道传回。'];
+      let step = 0;
+      document.querySelector('#try').addEventListener('click', () => {
+        document.querySelector('#result').textContent = messages[step++ % messages.length];
+      });
+    </script>
+  </body>
+</html>
